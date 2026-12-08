@@ -18,7 +18,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 <img width="1082" height="702" alt="image" src="https://github.com/user-attachments/assets/baead0e7-5d8a-40fe-8997-486c49b23c39" />
 
-4.Select the Extrude tool and enter a height of 50 mm to create the main rectangular block. 5. Select the front face of the block and create a new sketch. Draw a circle with a diameter of 50 mm at the required position.
+4.Select the Extrude tool and enter a height of 50 mm to create the main rectangular block.
+5. Select the front face of the block and create a new sketch. Draw a circle with a diameter of 50 mm at the required position.
 6. Select the Extrude tool and extend the circular profile outward by 20 mm to create the front cylindrical projection. 
 
 
